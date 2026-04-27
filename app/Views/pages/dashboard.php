@@ -9,3 +9,5 @@
 <a href="/logout">Logout</a>
 
 <?= $this->endSection(); ?>
+
+<a href="/profile">Lihat Profil</a>

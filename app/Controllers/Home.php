@@ -19,7 +19,13 @@ public function login()
 
     $username = $this->request->getPost('username');
 
-    $session->set('username', $username);
+    $session->set([
+        'username'   => $username,
+        'role'       => 'Mahasiswa',
+        'email'      => $username . '@gmail.com',
+        'login_time' => date('d-m-Y H:i:s'),
+        'logged_in'  => true
+    ]);
 
     return redirect()->to('/dashboard');
 }
@@ -37,5 +43,10 @@ public function logout()
 {
     session()->destroy();
     return redirect()->to('/');
+}
+
+public function profile()
+{
+    return view('pages/profile');
 }
 }
