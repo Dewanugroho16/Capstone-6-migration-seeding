@@ -1,13 +1,7 @@
 <?= $this->extend('layout/template'); ?>
-
 <?= $this->section('content'); ?>
 
-<h2>Dashboard</h2>
-
-<p>Selamat datang, <?= session('username'); ?> 👋</p>
-
-<a href="/logout">Logout</a>
+<h3>Dashboard</h3>
+<p>Selamat datang, <b><?= session()->get('username'); ?></b></p>
 
 <?= $this->endSection(); ?>
-
-<a href="/profile">Lihat Profil</a>

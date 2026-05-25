@@ -1,9 +1,14 @@
-<h2>Profil Pengguna</h2>
+<?= $this->extend('layout/template'); ?>
+<?= $this->section('content'); ?>
 
-<p>Username : <?= session('username'); ?></p>
-<p>Role : <?= session('role'); ?></p>
-<p>Email : <?= session('email'); ?></p>
-<p>Waktu Login : <?= session('login_time'); ?></p>
-<p>Status Login : <?= session('logged_in') ? 'Aktif' : 'Tidak Aktif'; ?></p>
+<h3>Profil Pengguna</h3>
 
-<a href="/dashboard">Kembali ke Dashboard</a>
+<ul>
+    <li><b>Username:</b> <?= session()->get('username'); ?></li>
+    <li><b>Role:</b> admin</li>
+    <li><b>Email:</b> user@gmail.com</li>
+    <li><b>Waktu Login:</b> <?= session()->get('login_time'); ?></li>
+    <li><b>Status:</b> Sudah Login</li>
+</ul>
+
+<?= $this->endSection(); ?>
