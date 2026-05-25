@@ -2,64 +2,51 @@
 
 namespace App\Controllers;
 
+use App\Models\UserModel;
+
 class Home extends BaseController
 {
     public function index()
     {
-        return view('pages/home', [
-            'title' => 'Login'
-        ]);
+        $model = new UserModel();
+
+        $data['users'] = $model->findAll();
+
+        return view('users_view', $data);
     }
 
-    public function about()
+    public function tambah()
     {
-        return view('pages/about', [
-            'title' => 'About'
-        ]);
+        return view('form_user');
     }
 
-    public function login()
+    public function simpan()
     {
-        $session = session();
+        $validation = \Config\Services::validation();
 
-        $username = $this->request->getPost('username');
+        $rules = [
+            'username' => 'required|min_length[3]',
+            'email'    => 'required|valid_email',
+            'password' => 'required|min_length[6]',
+            'role'     => 'required'
+        ];
 
-        $session->set([
-            'username'   => $username,
-            'role'       => 'Mahasiswa',
-            'email'      => $username . '@gmail.com',
-            'login_time' => date('d-m-Y H:i:s'),
-            'logged_in'  => true
-        ]);
+        if (!$this->validate($rules)) {
 
-        return redirect()->to('/dashboard');
-    }
-
-    public function dashboard()
-    {
-        if (!session()->get('logged_in')) {
-            return redirect()->to('/');
+            return redirect()->to('/tambah')
+                ->withInput()
+                ->with('errors', $validation->getErrors());
         }
 
-        return view('pages/dashboard', [
-            'title' => 'Dashboard'
+        $model = new UserModel();
+
+        $model->save([
+            'username' => $this->request->getPost('username'),
+            'email'    => $this->request->getPost('email'),
+            'password' => password_hash($this->request->getPost('password'), PASSWORD_DEFAULT),
+            'role'     => $this->request->getPost('role'),
         ]);
-    }
 
-    public function profile()
-    {
-        if (!session()->get('logged_in')) {
-            return redirect()->to('/');
-        }
-
-        return view('pages/profile', [
-            'title' => 'Profile'
-        ]);
-    }
-
-    public function logout()
-    {
-        session()->destroy();
         return redirect()->to('/');
     }
 }
