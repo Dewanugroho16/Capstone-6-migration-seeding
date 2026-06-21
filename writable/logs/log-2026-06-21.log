@@ -511,3 +511,70 @@ in APPPATH\Controllers\Barang.php on line 12.
  5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
  6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
  7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ci4-app\\ci4-app\\public\\index.php')
+CRITICAL - 2026-06-21 23:15:29 --> CodeIgniter\HTTP\Exceptions\HTTPException: 60 : SSL certificate problem: unable to get local issuer certificate
+[Method: GET, Route: barang-api]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 730.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(730): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('60', 'SSL certificate problem: unable to get local issuer certificate')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(402): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(171): CodeIgniter\HTTP\CURLRequest->send('GET', 'https://dummyjson.com/products')
+ 4 APPPATH\Controllers\BarangApi.php(14): CodeIgniter\HTTP\CURLRequest->request('GET', 'https://dummyjson.com/products')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\BarangApi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\BarangApi))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ci4-app\\ci4-app\\public\\index.php')
+CRITICAL - 2026-06-21 23:20:36 --> CodeIgniter\HTTP\Exceptions\HTTPException: 60 : SSL certificate problem: unable to get local issuer certificate
+[Method: GET, Route: barang-api]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 730.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(730): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('60', 'SSL certificate problem: unable to get local issuer certificate')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(402): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(171): CodeIgniter\HTTP\CURLRequest->send('GET', 'https://dummyjson.com/products')
+ 4 APPPATH\Controllers\BarangApi.php(14): CodeIgniter\HTTP\CURLRequest->request('GET', 'https://dummyjson.com/products')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\BarangApi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\BarangApi))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ci4-app\\ci4-app\\public\\index.php')
+CRITICAL - 2026-06-21 23:23:40 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: barang-api]
+in APPPATH\Controllers\BarangApi.php on line 19.
+ 1 APPPATH\Controllers\BarangApi.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\ci4-app\\ci4-app\\app\\Controllers\\BarangApi.php', 19)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\BarangApi->index()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\BarangApi))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ci4-app\\ci4-app\\public\\index.php')
+CRITICAL - 2026-06-21 23:39:27 --> CodeIgniter\HTTP\Exceptions\HTTPException: 60 : SSL certificate problem: unable to get local issuer certificate
+[Method: GET, Route: barang-api]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 730.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(730): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('60', 'SSL certificate problem: unable to get local issuer certificate')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(402): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(171): CodeIgniter\HTTP\CURLRequest->send('GET', 'https://dummyjson.com/products')
+ 4 APPPATH\Controllers\BarangApi.php(13): CodeIgniter\HTTP\CURLRequest->request('GET', 'https://dummyjson.com/products')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\BarangApi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\BarangApi))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ci4-app\\ci4-app\\public\\index.php')
+CRITICAL - 2026-06-21 23:45:00 --> ErrorException: file_get_contents(): SSL operation failed with code 1. OpenSSL Error messages:
+error:0A000086:SSL routines::certificate verify failed
+[Method: GET, Route: barang-api]
+in APPPATH\Controllers\BarangApi.php on line 11.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'file_get_contents(): SSL operation failed with code 1. OpenSSL Error messages:
+error:0A000086:SSL routines::certificate verify failed', 'C:\\xampp\\htdocs\\ci4-app\\ci4-app\\app\\Controllers\\BarangApi.php', 11)
+ 2 APPPATH\Controllers\BarangApi.php(11): file_get_contents('https://dummyjson.com/products')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\BarangApi->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\BarangApi))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ci4-app\\ci4-app\\public\\index.php')
