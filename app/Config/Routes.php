@@ -14,3 +14,6 @@ $routes->get('/logout', 'Home::logout');
 $routes->get('/', 'Home::index');
 $routes->get('/tambah', 'Home::tambah');
 $routes->post('/simpan', 'Home::simpan');
+$routes->get('/edit/(:num)', 'Home::edit/$1');
+$routes->post('/update/(:num)', 'Home::update/$1'); 
+$routes->get('/delete/(:num)', 'Home::delete/$1');

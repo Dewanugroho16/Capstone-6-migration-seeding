@@ -6,15 +6,14 @@ use App\Models\UserModel;
 
 class Home extends BaseController
 {
-    public function index()
-    {
-        $model = new UserModel();
+public function index()
+{
+    $model = new UserModel();
 
-        $data['users'] = $model->findAll();
+    $data['users'] = $model->findAll();
 
-        return view('users_view', $data);
-    }
-
+    return view('users_view', $data);
+}
     public function tambah()
     {
         return view('form_user');
@@ -49,4 +48,34 @@ class Home extends BaseController
 
         return redirect()->to('/');
     }
+    public function edit($id)
+{
+    $model = new \App\Models\UserModel();
+
+    $data['user'] = $model->find($id);
+
+    return view('edit_user', $data);
+}
+
+public function update($id)
+{
+    $model = new \App\Models\UserModel();
+
+    $model->update($id, [
+        'username' => $this->request->getPost('username'),
+        'email'    => $this->request->getPost('email'),
+        'role'     => $this->request->getPost('role')
+    ]);
+
+    return redirect()->to('/');
+}
+
+public function delete($id)
+{
+    $model = new \App\Models\UserModel();
+
+    $model->delete($id);
+
+    return redirect()->to('/');
+}
 }
